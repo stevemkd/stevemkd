@@ -1,0 +1,75 @@
+<svg width="840" height="178" viewBox="0 0 840 178" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="stevemkd GitHub Snapshot and Language Breakdown">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="412" y2="178" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="cardBorder" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.28"/>
+    </linearGradient>
+    <clipPath id="barClip">
+      <rect x="28" y="64" width="356" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+
+  <!-- Left Card: GitHub Snapshot -->
+  <g>
+    <rect x="0.75" y="0.75" width="410.5" height="176.5" rx="14" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.5"/>
+    <text x="28" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">GitHub Snapshot</text>
+    <text x="384" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#64748b">@stevemkd</text>
+
+    <!-- Stat Row 1 -->
+    <text x="28" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">Public Repositories</text>
+    <text x="384" y="76" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">34</text>
+    <line x1="28" y1="88" x2="384" y2="88" stroke="#1e293b"/>
+
+    <!-- Stat Row 2 -->
+    <text x="28" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">Total Contributions</text>
+    <text x="384" y="112" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">129</text>
+    <line x1="28" y1="124" x2="384" y2="124" stroke="#1e293b"/>
+
+    <!-- Stat Row 3 -->
+    <text x="28" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#94a3b8">Member Since</text>
+    <text x="384" y="148" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#f1f5f9">Oct 2020</text>
+  </g>
+
+  <!-- Right Card: Languages by Original Public Repos -->
+  <g transform="translate(428, 0)">
+    <rect x="0.75" y="0.75" width="410.5" height="176.5" rx="14" fill="url(#cardBg)" stroke="url(#cardBorder)" stroke-width="1.5"/>
+    <text x="28" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#818cf8">Top Languages</text>
+    <text x="384" y="38" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#64748b">by public repos</text>
+
+    <!-- Segmented bar (width 356) -->
+    <g clip-path="url(#barClip)">
+      <rect x="28" y="64" width="203" height="10" fill="#e34c26"/>
+      <rect x="231" y="64" width="51" height="10" fill="#8b5cf6"/>
+      <rect x="282" y="64" width="34" height="10" fill="#3178c6"/>
+      <rect x="316" y="64" width="34" height="10" fill="#3776ab"/>
+      <rect x="350" y="64" width="34" height="10" fill="#38bdf8"/>
+    </g>
+
+    <!-- Legend Column 1 -->
+    <g transform="translate(28, 102)">
+      <circle cx="5" cy="0" r="4.5" fill="#e34c26"/>
+      <text x="16" y="4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">HTML <tspan fill="#64748b">57%</tspan></text>
+
+      <circle cx="5" cy="26" r="4.5" fill="#8b5cf6"/>
+      <text x="16" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">C# <tspan fill="#64748b">14%</tspan></text>
+
+      <circle cx="5" cy="52" r="4.5" fill="#3178c6"/>
+      <text x="16" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">TypeScript <tspan fill="#64748b">10%</tspan></text>
+    </g>
+
+    <!-- Legend Column 2 -->
+    <g transform="translate(214, 102)">
+      <circle cx="5" cy="0" r="4.5" fill="#3776ab"/>
+      <text x="16" y="4" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">Python <tspan fill="#64748b">10%</tspan></text>
+
+      <circle cx="5" cy="26" r="4.5" fill="#38bdf8"/>
+      <text x="16" y="30" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#cbd5e1">CSS <tspan fill="#64748b">10%</tspan></text>
+
+      <text x="0" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#475569">21 repos · excl. forks</text>
+    </g>
+  </g>
+</svg>
