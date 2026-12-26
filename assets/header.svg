@@ -56,7 +56,7 @@
       <text x="140" y="77" font-family="'Segoe UI', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94a3b8">,</text>
       <text x="28" y="96" font-family="'Segoe UI', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#38bdf8">focus</text>
       <text x="65" y="96" font-family="'Segoe UI', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94a3b8">:</text>
-      <text x="75" y="96" font-family="'Segoe UI', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#fde68a">["Web", "APIs"]</text>
+      <text x="75" y="96" font-family="'Segoe UI', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#fde68a">["RAG", "Agents"]</text>
       <text x="179" y="96" font-family="'Segoe UI', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94a3b8">,</text>
       <text x="28" y="115" font-family="'Segoe UI', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#38bdf8">ship</text>
       <text x="58" y="115" font-family="'Segoe UI', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94a3b8">:</text>
@@ -80,12 +80,12 @@
 
     <!-- Subtitle -->
     <text x="44" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#cbd5e1">
-      Full-Stack Developer  •  Backend APIs  •  Modern Web Apps
+      AI / LLM Application Engineer  •  Agents &amp; RAG  •  FastAPI
     </text>
 
     <!-- Stack line -->
     <text x="44" y="174" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#64748b">
-      TypeScript  ·  Python  ·  Next.js  ·  FastAPI  ·  Django  ·  C#
+      Python  ·  FastAPI  ·  RAG / Agents  ·  TypeScript  ·  Next.js  ·  Docker
     </text>
   </g>
 
